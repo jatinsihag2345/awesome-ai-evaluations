@@ -65,6 +65,7 @@ A curated list of frontier AI evaluation benchmarks, long-horizon agent test sui
 
 ## 🛠️ Evaluation Frameworks & Toolkits
 - **[Inspect AI](https://inspect.ai-safety-institute.org.uk/)** - UK AI Safety Institute's framework for large language model evaluations.
+- **[NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)** - Compare aligned n8n mission observations using fixed token-count fixtures.
 - **[OpenAI Evals](https://github.com/openai/evals)** - Framework for evaluating LLMs and LLM-powered systems.
 - **[DeepEval](https://github.com/confident-ai/deepeval)** - Production-grade unit testing framework for LLM applications.
 - **[Promptfoo](https://www.promptfoo.dev/)** - Fast, lightweight CLI evaluation tool for prompt engineering and red-teaming.
